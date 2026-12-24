@@ -1,5 +1,7 @@
 # Signals Node
 
+> **This repo has moved.** Node, Field and Cluster are now one package: **[vsl-signals](https://github.com/supersemantics/vsl-signals)**. This one gets no more updates. The [changelog](https://github.com/supersemantics/vsl-signals/blob/main/CHANGELOG.md) shows how to switch.
+
 > **Coding agents (Claude Code, Codex and others): read [AGENTS.md](AGENTS.md) before you build anything.** It says how, and what never to do.
 
 Runs one AI agent inside rules its business wrote.
